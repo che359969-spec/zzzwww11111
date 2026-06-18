@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "E0UiP3SHIdQFu3yYyxuQ2"
+uri = "file://artifacts/portfolio/src/assets/hero-bg.png"
+type = "image"
+title = "hero brutalist space"
+
+[[generated]]
+id = "o_TYeaDX_ZrAG1UuqCXFI"
+uri = "file://artifacts/portfolio/src/assets/about-bg.png"
+type = "image"
+title = "about identity space"
+
+[[generated]]
+id = "xYgIZ8BlpUnUgpN5wA9Zm"
+uri = "file://artifacts/portfolio/src/assets/resume-bg.png"
+type = "image"
+title = "resume control room"
+
+[[generated]]
+id = "SPs3KomHiE5L5i51AFRy2"
+uri = "file://artifacts/portfolio/src/assets/portfolio-bg.png"
+type = "image"
+title = "portfolio exhibition hall"
+
+[[generated]]
+id = "4b-6HMQd-6zynG_HI3I9E"
+uri = "file://artifacts/portfolio/src/assets/contact-bg.png"
+type = "image"
+title = "contact terminal space"
