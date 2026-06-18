@@ -68,7 +68,7 @@ export default function HeroSection() {
           </div>
 
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-mono font-bold tracking-tighter uppercase text-white glow-text leading-none">
-            空间<br /><span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">虚空</span>
+            朱旺<br /><span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">作品集</span>
           </h1>
 
           <p className="max-w-xl mt-4 text-sm md:text-base text-muted-foreground leading-relaxed">

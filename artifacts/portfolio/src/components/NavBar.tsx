@@ -38,7 +38,7 @@ export default function NavBar() {
           onClick={() => scrollTo("hero")}
           data-testid="nav-logo"
         >
-          空间<span className="text-primary">_虚空</span>
+          朱旺<span className="text-primary">_ZW</span>
         </div>
 
         <div className="hidden md:flex gap-8">

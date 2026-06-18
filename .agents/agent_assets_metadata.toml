@@ -30,3 +30,27 @@ id = "4b-6HMQd-6zynG_HI3I9E"
 uri = "file://artifacts/portfolio/src/assets/contact-bg.png"
 type = "image"
 title = "contact terminal space"
+
+[[generated]]
+id = "0eZ9F-jXjwN5Y8GHTCqsW"
+uri = "file://artifacts/portfolio/src/assets/proj-webgl.png"
+type = "image"
+title = "webgl black hole project"
+
+[[generated]]
+id = "aWl9hM6sEx7p7kG_6shLA"
+uri = "file://artifacts/portfolio/src/assets/proj-brutalist.png"
+type = "image"
+title = "brutalist furniture brand"
+
+[[generated]]
+id = "ei6wQBiCFMaJuUdqrU2BE"
+uri = "file://artifacts/portfolio/src/assets/proj-neural.png"
+type = "image"
+title = "neural network dashboard"
+
+[[generated]]
+id = "w_PFQnV1vZgtNKQWbHUEh"
+uri = "file://artifacts/portfolio/src/assets/proj-museum.png"
+type = "image"
+title = "3D spatial museum"

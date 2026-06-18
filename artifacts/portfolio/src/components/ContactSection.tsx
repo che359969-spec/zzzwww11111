@@ -68,15 +68,6 @@ export default function ContactSection() {
                 data-testid="input-message"
               />
             </div>
-
-            <button
-              type="submit"
-              className="mt-4 bg-[hsl(var(--terminal-green))]/10 border border-[hsl(var(--terminal-green))] text-[hsl(var(--terminal-green))] py-4 font-bold tracking-widest uppercase hover:bg-[hsl(var(--terminal-green))] hover:text-black transition-all duration-300 relative overflow-hidden group"
-              data-testid="btn-transmit"
-            >
-              <span className="relative z-10">发送信号</span>
-              <div className="absolute inset-0 bg-[hsl(var(--terminal-green))]/20 animate-pulse group-hover:opacity-0" />
-            </button>
           </form>
         </motion.div>
 
@@ -108,7 +99,7 @@ export default function ContactSection() {
 
         <footer className="mt-24 text-center pb-8">
           <p className="font-mono text-[10px] text-white/30 tracking-[0.3em]">
-            © 2025 空间_虚空. 所有系统运行正常.
+            © 2025 朱旺. ALL SYSTEMS OPERATIONAL.
           </p>
         </footer>
       </div>
